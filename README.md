@@ -67,14 +67,14 @@ responsibilities the dialogue class was responsible for before.
 
 
  ## Screenshots
- > Screenshots of the input/output after running your application
+ > ## Screenshots of the input/output after running application
 ![Interface1](https://github.com/user-attachments/assets/8af596b4-b356-4252-b774-4d44510c23c6)
 
 ![Interface2](https://github.com/user-attachments/assets/f59d49c9-2f63-40c2-8b06-14766cdf655d)
 
 
 >
-> Screenshot of Testing:
+> ## Screenshot of Testing:
 ![RunTest1](https://github.com/user-attachments/assets/ccdd35dd-3688-46be-92bd-4170214fbdaf)
 ![RunTest2](https://github.com/user-attachments/assets/96b629f7-25ea-4f28-a4d5-8902eed6794f)
 ![RunTest3](https://github.com/user-attachments/assets/bbda737e-3c63-48ad-989d-68547a1c9e79)
