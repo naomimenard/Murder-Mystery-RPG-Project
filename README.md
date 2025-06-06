@@ -72,6 +72,8 @@ responsibilities the dialogue class was responsible for before.
 
 ![Interface2](https://github.com/user-attachments/assets/f59d49c9-2f63-40c2-8b06-14766cdf655d)
 
+![Interface3](https://github.com/user-attachments/assets/7e7675b4-a177-4dca-a8ae-bacf996ffdc6)
+
 
 >
 > ## Screenshot of Testing:
